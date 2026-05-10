@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: e2e-demo-1778419679
+  description: Final E2E test all 3 toggles
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/e2e-demo-1778419679
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - spring-boot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: commerce-orderas
